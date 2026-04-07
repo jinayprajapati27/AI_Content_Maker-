@@ -256,6 +256,14 @@ body {
     color: var(--text-secondary);
     font-size: 1.1rem;
     box-shadow: inset 0 2px 20px rgba(0, 0, 0, 0.2);
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+}
+
+.content-output img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
 }
 
 /* Editorial Content Styling */
@@ -297,5 +305,14 @@ body {
 @media (max-width: 768px) {
     .nav-links { display: none; }
     .hero-title { font-size: 2.5rem; }
-    .content-output { padding: 1.5rem; }
+    .hero-subtitle { font-size: 1.1rem; padding: 0 1rem; }
+    .glass-card { padding: 1.5rem; width: 95%; }
+    .content-output { 
+        padding: 1.5rem; 
+        font-size: 1rem;
+        word-break: break-word;
+    }
+    .results-container {
+        padding: 0 1rem 4rem;
+    }
 }
