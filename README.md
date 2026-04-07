@@ -2,6 +2,10 @@
 
 AI Content Maker is a premium, high-performance content generation tool built with **Node.js**, **Express**, and **Google Gemini AI**. It features a state-of-the-art "Obsidian Emerald" UI designed to provide a professional and immersive experience for content creators.
 
+## 🔗 Live Demo
+
+Experience the AI Content Maker live here: [https://ai-content-maker-orpin.vercel.app/](https://ai-content-maker-orpin.vercel.app/)
+
 ## ✨ Features
 
 - **Obsidian Emerald UI**: A sophisticated dark-mode aesthetic with glassmorphic cards and vibrant emerald accents.
